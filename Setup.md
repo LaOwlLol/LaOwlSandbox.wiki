@@ -3,8 +3,8 @@
 First Person Shooter Development for Unreal Engine 4.
 
 
-
 ##Simple Setup
+
 
 ###1. Create an Unreal Engine 4 Project:
 
@@ -36,8 +36,8 @@ Verify the location where Git Desktop has cloned the project. You will need this
 ![rebuild](https://cloud.githubusercontent.com/assets/1817852/22622065/2c54e650-eaf7-11e6-93a7-fb7c7f7d12c4.png)
 
 1. With Visual Studio Open, close the UE4 Editor. (File->Open Visual Studio before closing UE4)
-2. In Visual Studio select Build->Rebuild Solution.  (this may take some time, have a snack or chill)
-3.  When it finishes you can re-open UE4 and in the C++ folder in content browser you should see all the classed added from Git project.
+2. In Visual Studio select Build->Rebuild Solution.  (This may take some time, have a snack or chill)
+3.  When it finishes you can re-open UE4 and in the C++ folder in content browser you should see all the classes added from Git project.
 
 
 
@@ -48,5 +48,5 @@ Verify the location where Git Desktop has cloned the project. You will need this
 
 1.  Press "Sync" in Github Desktop then repeat step 3 and 4 in setup.
 
-  - If all else fails delete Unreal Project directory and repeat simple Setup 1, 3 and 4 (skip 2 you got the git right?) 
+  - If all else fails delete Unreal Project directory and repeat simple Setup 1, 3, and 4 (skip 2 you got the git right?) 
 
