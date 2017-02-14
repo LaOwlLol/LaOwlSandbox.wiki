@@ -1,1 +1,3 @@
 Welcome to the FPDev wiki!
+
+![shitty](https://cloud.githubusercontent.com/assets/1817852/22916194/9d596d92-f242-11e6-899d-ec15618feb79.png)
