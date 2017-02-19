@@ -4,7 +4,7 @@ These are c++ classes that can be extended with Blueprints.
 * **FPDevCharacter** - Unreal Character with player Controller inputs, SkeletalMesh, First Person Camera, basic health system, WeaponComponent, Projectile, and Weapon Function (WeaponMechanic).
 * **[FPDevProjectile](https://github.com/LaOwlLol/FPDev/wiki/Projectile)** - Basic projectile (so far unmodified from template?)
 * **WeaponComponent** - Custom SkeletalMesh for visual/audio of a weapon.
-* **WeaponMechanic** - Custom UObject for defining weapon functionality.  
+* **[WeaponMechanic](https://github.com/LaOwlLol/FPDev/wiki/Weapon-Mechanic)** - Custom UObject for defining weapon functionality.  
 
 
 ##Extending C++ Classes to create a Blueprint Class:
