@@ -1,0 +1,21 @@
+Weapon Mechanics control the function of the character's weapon.  To change the properties of the character's weapons use the Weapon Mechanics helper functions _'Weapon Modifiers'_ after retrieving the character's _'WeaponFunction'_ member with _GetWeaponFunction()_.
+
+
+### Weapon Modifiers
+
+* **ChangePattern(TArray<bool> NewPattern, int32 Width)** - Change _SpreadPattern_ to the given NewPattern array, with given Width. Returns false if invalid pattern and width is given (ie NewPattern.Num() < Width see _SpreadPattern_ below)
+* **ModifyShotMultiplier(int32 Multiplier)** - Change_ShotMultiplier_, the number of rounds fired per trigger pull, to Multiplier.  This helper checks that a minimum of 1 round fires per trigger pull. There is no maximum.
+* **UpgradeShotMultiplier(int32 Bonus)** - Increase _ShotMultiplier_ by Bonus. No upper limit.
+* **DowngradeShotMultiplier(int32 Penalty)** - Decrease _ShotMultiplier_ by Penalty. 
+* **ModifyFireDelay(float Delay)** - Set _FireDelay_, the cool down or delay between trigger pulls, to Delay. No maximum, minimum of zero point zero.   Automatically set to minimum when it is exceeded.  The minimum may change in the future.
+* **IncreaseFireDelay(float Delta)** - Increase _FireDelay_ by Detla. No maximum.
+* **DecreaseFireDelay(float Delta)** - Decrease _FireDelay_ by Delta. Automatically set to minimum if exceeded.
+* **ModifyShotMultiplierDelay(float Delay)** - Set _MutliplierDelay_, the delay between rounds, to Delay. No max enforced, but you should not let the _ShotMultiplier_ times _MultiplierDelay_ be greater than the _FireDelay_. otherwise the player can fire a consecutive shot before a multi-round burst is complete. Minimum of zero point zero. Automatically set to minimum when it is exceeded.  The minimum may change in the future.
+* **IncreaseShotMultiplierDelay(float Delta)** - Increase _MultiplierDelay_ by Delta.
+* **DecreaseShotMultiplierDelay(float Delta)** - Decrease _MultiplierDelay_ by Delta.
+* **ModifySpreadDepth(float Depth)** - Set the _SpreadDepth_, the distance away from the barrel the _SpreadPattern_ reaches the _SpreadArea_, to Depth. No maximum.  Minimum of zero point zero.  _SpreadDepth_ is automatically set to minimum if it is exceeded. Minimum may change in the future.
+* **IncreaseSpreadDepth(float Delta)** - Increase _SpreadDepth_ by Delta.
+* **DecreaseSpreadDepth(float Delta)** - Decreade _SpreadDepth_ by Delta.
+* **ModifySpreadArea(float Area)** - Set _SreadArea_, the unit squared size or 2D space _SpreadPattern_ fit in, to Area. No maximum. Minimum of zero point zero.  _SpreadArea_ automatically ser to minimum if is its exceeded. 
+* **IncreaseSpreadArea(float Delta)** - Increase _SpreadArea_ by Delta.
+* **DecreaseSpreadArea(float Delta)** - Decrease _SpreadArea_ by Delta.
