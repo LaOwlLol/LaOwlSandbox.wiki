@@ -1,7 +1,7 @@
 Weapon Mechanics control the function of the character's weapon.  To change the properties of the character's weapons use the Weapon Mechanics helper functions _'Weapon Modifiers'_ after retrieving the character's _'WeaponFunction'_ member with _GetWeaponFunction()_.
 
 
-### Weapon Modifiers
+### Weapon Modifiers:
 
 * **ChangePattern(bool[] NewPattern, int32 Width)** - Change _SpreadPattern_ to the given NewPattern array, with given Width. Returns false if invalid pattern and width is given (ie NewPattern.Num() < Width see _SpreadPattern_ below)
 * **ModifyShotMultiplier(int32 Multiplier)** - Change_ShotMultiplier_, the number of rounds fired per trigger pull, to Multiplier.  This helper checks that a minimum of 1 round fires per trigger pull. There is no maximum.
@@ -19,3 +19,9 @@ Weapon Mechanics control the function of the character's weapon.  To change the 
 * **ModifySpreadArea(float Area)** - Set _SreadArea_, the unit squared size or 2D space _SpreadPattern_ fit in, to Area. No maximum. Minimum of zero point zero.  _SpreadArea_ automatically ser to minimum if is its exceeded. 
 * **IncreaseSpreadArea(float Delta)** - Increase _SpreadArea_ by Delta.
 * **DecreaseSpreadArea(float Delta)** - Decrease _SpreadArea_ by Delta.
+
+### SpreadPattern, SpreadDepth, and SpreadArea Explained:
+
+![speadpatterndepthareaex](https://cloud.githubusercontent.com/assets/1817852/23107813/a48ebfc8-f6c9-11e6-83fd-57714da44ae0.png)
+
+
