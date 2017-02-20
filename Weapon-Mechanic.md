@@ -4,7 +4,7 @@ Weapon Mechanics control the function of the character's weapon.  To change the 
 ### Weapon Modifiers:
 
 * **ChangePattern(bool[] NewPattern, int32 Width)** - Change _SpreadPattern_ to the given NewPattern array, with given Width. Returns false if invalid pattern and width is given (ie NewPattern.Num() < Width see _SpreadPattern_ below)
-* **ModifyShotMultiplier(int32 Multiplier)** - Change_ShotMultiplier_, the number of rounds fired per trigger pull, to Multiplier.  This helper checks that a minimum of 1 round fires per trigger pull. There is no maximum.
+* **ModifyShotMultiplier(int32 Multiplier)** - Change _ShotMultiplier_, the number of rounds fired per trigger pull, to Multiplier.  This helper checks that a minimum of 1 round fires per trigger pull. There is no maximum.
 * **UpgradeShotMultiplier(int32 Bonus)** - Increase _ShotMultiplier_ by Bonus. No upper limit.
 * **DowngradeShotMultiplier(int32 Penalty)** - Decrease _ShotMultiplier_ by Penalty. 
 * **ModifyFireDelay(float Delay)** - Set _FireDelay_, the cool down or delay between trigger pulls, to Delay. No maximum, minimum of zero point zero.   Automatically set to minimum when it is exceeded.  The minimum may change in the future.
