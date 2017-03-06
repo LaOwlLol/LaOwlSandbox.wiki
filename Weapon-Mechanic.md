@@ -22,6 +22,8 @@ Weapon Mechanics control the function of the character's weapon.  To change the 
 * **IncreaseSpreadArea(float Delta)** - Increase _SpreadArea_ by Delta.
 * **DecreaseSpreadArea(float Delta)** - Decrease _SpreadArea_ by Delta.
 
+# **In Depth:**
+
 ### SpreadPattern, SpreadDepth, and SpreadArea Explained:
 
 The "Weapon Spread" system allows you to define a variety of weapons that fire multiple projectiles scattered like a buck shot shotgun or spread like a  multi-rocket system. 
