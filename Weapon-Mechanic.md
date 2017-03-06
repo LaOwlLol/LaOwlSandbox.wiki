@@ -3,6 +3,8 @@ Weapon Mechanics control the function of the character's weapon.  To change the 
 
 ### Weapon Modifiers:
 
+
+* **ToggleFullAutomatic()** - Switch between semi-automatic and full-automatic.  
 * **ChangePattern(bool[] NewPattern, int32 Width)** - Change _SpreadPattern_ to the given NewPattern array, with given Width. Returns false if invalid pattern and width is given (ie NewPattern.Num() < Width see _SpreadPattern_ below)
 * **ModifyShotMultiplier(int32 Multiplier)** - Change _ShotMultiplier_, the number of rounds fired per trigger pull, to Multiplier.  This helper checks that a minimum of 1 round fires per trigger pull. There is no maximum.
 * **UpgradeShotMultiplier(int32 Bonus)** - Increase _ShotMultiplier_ by Bonus. No upper limit.
@@ -22,6 +24,19 @@ Weapon Mechanics control the function of the character's weapon.  To change the 
 
 ### SpreadPattern, SpreadDepth, and SpreadArea Explained:
 
+The "Weapon Spread" system allows you to define a variety of weapons that fire multiple projectiles scattered like a buck shot shotgun or spread like a  multi-rocket system. 
+
 ![speadpatterndepthareaex](https://cloud.githubusercontent.com/assets/1817852/23107813/a48ebfc8-f6c9-11e6-83fd-57714da44ae0.png)
 
+The image above show how a 2D array is used.  The default WeaponMechanic has three elements with the middle (or second) element true.  This results in a single shot which reaches the center of the radical SpreadDepth away from the barrel of the weapon. 
 
+Use ChangePattern(NewPattern, Width)  to change the spread pattern.  The "NewPattern" you provide is in the form of a one dimensional array. You may define a 2D array patterns by providing an array of length Width*N, where N is the height of your 2D pattern. Invalid NewPattern Width combinations (length/width is not an integer) will not apply and return false. 
+
+
+### ShotMultiplier,  MultiplierDelay, and FireDelay Explained:
+     
+A  WeaponMechanic with a ShotMultiplier greater than one fires multiple rounds. (even with a pattern! ooh! ahh!)  Rounds are repeated automatically at MultiplierDelay intervals and trigger the WeaponComponent animations and sound for each round.  
+
+FireDelay on the other hand controls the delay between trigger pulls.  That means ShotMultiplier * MultiplierDelay should be less than FireDelay.  Otherwise the player may pull the trigger more rapidly than multi round bursts leading to undesired behavior.  
+
+If the WeaponMechanic has FullAutomatic set to true via ToggleFullAutomatic() the player and hold the fire button to fire repeated rounds.  
