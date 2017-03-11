@@ -9,7 +9,7 @@ Welcome to the FPDev wiki!
     1. [Getting Started](https://github.com/LaOwlLol/FPDev/wiki/Setup): how to import into your own sandbox.
     2. See [Base Classes](https://github.com/LaOwlLol/FPDev/wiki/Base-Classes) for more about extending the framework with UE4 blueprints.
         1. Create a [Weapon](https://github.com/LaOwlLol/FPDev/wiki/Weapon-Component) and attach it to your character.
-        2. Create a [Projectile](https://github.com/LaOwlLol/FPDev/wiki/Setup).
+        2. Create a [Projectile](https://github.com/LaOwlLol/FPDev/wiki/Projectile).
         3. Create a [Mortal Actor](https://github.com/LaOwlLol/FPDev/wiki/Mortal-Actor) as a target dummy.
     3. Advanced:
         1. [Weapon Mechanics](https://github.com/LaOwlLol/FPDev/wiki/Weapon-Mechanic)
