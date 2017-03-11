@@ -1,5 +1,6 @@
 Weapon Mechanics control the function of the character's weapon.  To change the properties of the character's weapons use the Weapon Mechanics helper functions _'Weapon Modifiers'_ after retrieving the character's _'WeaponFunction'_ member with _GetWeaponFunction()_.
 
+You may also make Blueprint class extension of the WeaponMechanic base class to customize your own WeaponMechnic type.  There are two helper functions on the FPDevCharacter class for changing the _WeaponFunction_ member to a WeaponMechanic subclass.  _ChangeWeaponMechanicClass()_ will take a WeaponMechanic subclass and constructs a new object to use as the character's _WeaponFunction_.  _SetWeaponFunction()_ takes an already constructed WeaponMechanic object and set the character's to it.
 
 ### Weapon Modifiers:
 
@@ -9,10 +10,10 @@ Weapon Mechanics control the function of the character's weapon.  To change the 
 * **ModifyShotMultiplier(int32 Multiplier)** - Change _ShotMultiplier_, the number of rounds fired per trigger pull, to Multiplier.  This helper checks that a minimum of 1 round fires per trigger pull. There is no maximum.
 * **UpgradeShotMultiplier(int32 Bonus)** - Increase _ShotMultiplier_ by Bonus. No upper limit.
 * **DowngradeShotMultiplier(int32 Penalty)** - Decrease _ShotMultiplier_ by Penalty. 
-* **ModifyFireDelay(float Delay)** - Set _FireDelay_, the cool down or delay between trigger pulls, to Delay. No maximum, minimum of zero point zero.   Automatically set to minimum when it is exceeded.  The minimum may change in the future.
+* **ModifyFireDelay(float Delay)** - Set _FireDelay_, the cool down or delay between trigger pulls, to Delay. No maximum, minimum of _MultiplierDelay_ * _ShotMultiplier_.   Automatically set to minimum when it is exceeded.
 * **IncreaseFireDelay(float Delta)** - Increase _FireDelay_ by Detla. No maximum.
 * **DecreaseFireDelay(float Delta)** - Decrease _FireDelay_ by Delta. Automatically set to minimum if exceeded.
-* **ModifyShotMultiplierDelay(float Delay)** - Set _MutliplierDelay_, the delay between rounds, to Delay. No max enforced, but you should not let the _ShotMultiplier_ times _MultiplierDelay_ be greater than the _FireDelay_. otherwise the player can fire a consecutive shot before a multi-round burst is complete. Minimum of zero point zero. Automatically set to minimum when it is exceeded.  The minimum may change in the future.
+* **ModifyShotMultiplierDelay(float Delay)** - Set _MutliplierDelay_, the delay between rounds, to Delay. No max enforced. Minimum of 0.001. Automatically set to minimum when it is exceeded.  The minimum may change in the future.
 * **IncreaseShotMultiplierDelay(float Delta)** - Increase _MultiplierDelay_ by Delta.
 * **DecreaseShotMultiplierDelay(float Delta)** - Decrease _MultiplierDelay_ by Delta.
 * **ModifySpreadDepth(float Depth)** - Set the _SpreadDepth_, the distance away from the barrel the _SpreadPattern_ reaches the _SpreadArea_, to Depth. No maximum.  Minimum of zero point zero.  _SpreadDepth_ is automatically set to minimum if it is exceeded. Minimum may change in the future.
@@ -39,6 +40,6 @@ Use ChangePattern(NewPattern, Width)  to change the spread pattern.  The "NewPat
      
 A  WeaponMechanic with a ShotMultiplier greater than one fires multiple rounds. (even with a pattern! ooh! ahh!)  Rounds are repeated automatically at MultiplierDelay intervals and trigger the WeaponComponent animations and sound for each round.  
 
-FireDelay on the other hand controls the delay between trigger pulls.  That means ShotMultiplier * MultiplierDelay should be less than FireDelay.  Otherwise the player may pull the trigger more rapidly than multi round bursts leading to undesired behavior.  
+FireDelay on the other hand controls the delay between trigger pulls. It's important to note that FireDelay can be no less than ShotMultiplier * MultiplierDelay.  Otherwise the player could pull the trigger more rapidly than multi round bursts leading to undesired behavior.  This limit is enforced, and when the MultiplierDelay is modified the current FireDelay is checked and increased if it became invalid, by change to MultiplierDelay change.  (_Please let me know with an issue if you find a way to break this_)
 
-If the WeaponMechanic has FullAutomatic set to true via ToggleFullAutomatic() the player and hold the fire button to fire repeated rounds.  
+If the WeaponMechanic has FullAutomatic set to true via ToggleFullAutomatic() the player can hold the fire button to fire repeated rounds.  
