@@ -1,0 +1,1 @@
+This document will guide you to creating a PlayerShip blueprint.  Later!  right now i just needed a link to this document.  >_<
