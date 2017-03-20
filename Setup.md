@@ -6,6 +6,7 @@
 1. Select from C++ project templates "First Person"
 2. Create the template in a Folder separate from Git project location.
 3. Name the project "FPDev", otherwise C++ files with not compile.
+    * You will also need to add some input bindings and modify some of the GameMode settings. [Read more here.](https://github.com/LaOwlLol/FPDev/wiki/UE4-Project-Settings-and-details.)
 
 ###2. Clone the project from this site:
 
