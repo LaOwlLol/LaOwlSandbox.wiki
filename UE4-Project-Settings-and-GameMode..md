@@ -6,7 +6,7 @@ So this project was originally started with the First person shooter template, b
 Head over to the project's input setting by going to Edit--->Project Settings...--->Input
 Now make sure you have all the bindings included in the following Image.
 
-![input](https://cloud.githubusercontent.com/assets/1817852/24086602/8c8fe0c8-0ce0-11e7-9363-037f923ed000.png)
+![input_v0 2](https://cloud.githubusercontent.com/assets/1817852/24333840/173d9bcc-1225-11e7-860c-a639a772ef9e.png)
 
 Most of these should have been included by creating the template project.  The new entries are for the PlayerShip class. Thruster, Break, and Impulse are new.  
 
