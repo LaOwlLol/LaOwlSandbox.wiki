@@ -1,6 +1,6 @@
 Welcome to the FPDev wiki!
 
-![spread](https://cloud.githubusercontent.com/assets/1817852/23106266/4eba86fe-f6b0-11e6-8e93-09cbb761db57.png)
+[Check out a demo of the recent features here! ]( https://www.youtube.com/5yja5HYwdXk)
 
 ## Guide to this Project
 
@@ -13,3 +13,5 @@ Welcome to the FPDev wiki!
         3. Create a [Mortal Actor](https://github.com/LaOwlLol/FPDev/wiki/Mortal-Actor) as a target dummy.
     3. Advanced:
         1. [Weapon Mechanics](https://github.com/LaOwlLol/FPDev/wiki/Weapon-Mechanic)
+
+![spread](https://cloud.githubusercontent.com/assets/1817852/23106266/4eba86fe-f6b0-11e6-8e93-09cbb761db57.png)``
