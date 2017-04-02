@@ -1,6 +1,6 @@
 Welcome to the FPDev wiki!
 
-[Check out a demo of the recent features here! ](https://youtu.be/FTDpSzUfVYs)
+[Check out a demo of the recent features here! ](https://youtu.be/KLyGWIcC1z8)
 
 ## Guide to this Project
 
