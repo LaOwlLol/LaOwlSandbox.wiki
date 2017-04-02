@@ -12,7 +12,7 @@ These are c++ classes.  Most of them are extendable into blueprint classes for g
 
 * **MortalCharacter** - Unreal Character with basic health system, weapon system, Projectile, and WeaponComponent.
 * **NonPlayerCharacter** - This was a basic implementation of the AI example in Unreal Engine 4.X by Example (Carnall).  It will likely be modified heavily, and/or become discarded in favor of a ship version.
-* **[WeaponComponent](https://github.com/LaOwlLol/FPDev/wiki/Weapon-Component)** - Custom SkeletalMesh for visual/audio of a weapon.  Still in use for MortalCharater which is the base for NPCCharacter.
+* **[WeaponComponent](https://github.com/LaOwlLol/FPDev/wiki/Weapon-Component)** - Custom SkeletalMesh for visual/audio of a weapon.  Still in use for MortalCharater which is the base for NonPlayerCharacter.
 
 ## Deprecated classes:
 
