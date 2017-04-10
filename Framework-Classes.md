@@ -7,6 +7,7 @@ These are c++ classes.  Most of them are extendable into blueprint classes for g
 * **PlayerShip**  A ShipPawn with input bindings and spring arm camera.
 * **[FPDevProjectile](https://github.com/LaOwlLol/FPDev/wiki/Projectile)** - Basic projectile (so far unmodified from template?)
 * **[WeaponMechanic](https://github.com/LaOwlLol/FPDev/wiki/Weapon-Mechanic)** - Custom UObject for defining weapon functionality.  
+* **[ImpulseEngineComponent](https://github.com/LaOwlLol/FPDev/wiki/ImpulseEngineComponent)** - Custom UPrimitiveComponent for defining ship movement characteristics.  
 
 ## Semi-Deprecated classes:
 
