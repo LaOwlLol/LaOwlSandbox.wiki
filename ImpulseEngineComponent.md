@@ -1,4 +1,4 @@
-The _**Impulse Engine**_ is an aircraft component that defines movement characteristics of an aircraft.  This Actor component also extends UPrimitiveComponent so that designers may use the UE4 component editor to customize the graphics associated with the aircraft (yes aircraft, having an engine on the aircraft allows you to attach components in the aircraft blueprint no ImpulseEngine blueprint).
+The _**Impulse Engine**_ is an aircraft component that defines movement characteristics of an aircraft.  This Actor component also extends UPrimitiveComponent so that designers may use the UE4 component editor to customize the graphics associated with the aircraft (yes aircraft, having an engine on the aircraft allows you to attach components in the aircraft blueprint not ImpulseEngine blueprint).
 
 The aircraft movement characteristics do not entirely emulate real aircraft.  That said my intention is to provide the designer enough variables to define a variety of 'engine profiles'.
 
