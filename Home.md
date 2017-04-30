@@ -1,5 +1,11 @@
 Welcome to the FPDev wiki!
 
+April 30, 2017:  I'm currently working on a large refactor of the project which will probably include renaming a lot of files and the UE4 sandbox project.  I hope to have code soon, but also documents in this wiki updated to reflect changes. 
+
+Motivation and things expected to change:
+
+The way the  Mortal Interface was used as a mix-in to UE4 Gameplay Framework (Actor, Pawn, Character specifically) complicated the creation of both Ship Pawns and Ship Characters.  So I'me working on refactoring the hierarchy by making Health a component and potentially cleaning up a few of the other component as well (weapons, impulse engines). 
+
 [Check out a demo of the recent features here! ](https://youtu.be/KLyGWIcC1z8)
 
 ## Guide to this Project
