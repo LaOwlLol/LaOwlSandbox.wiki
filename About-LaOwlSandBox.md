@@ -2,7 +2,7 @@
 ## What is it?
 
 
-This is a sandbox for game development in Unreal Engine 4.  That means for the most part its a place where I can experiment.  It's also targeted to be a framework providing some fundamental elements of First Person games (Health, Weapons, et cetera).  It's a way to practice and polish my skills, and most of all just a place to kick back and let loose (>_>)!
+This is a sandbox for game development in Unreal Engine 4.  That means for the most part its a place where I can experiment.  It's also targeted to be a framework providing some fundamental elements for games (Health, Weapons, et cetera).  It's a way to practice and polish my skills, and most of all just a place to kick back and let loose (>_>)!
 
 
 You are welcome to use the output and contents of this sandbox to experiment in UE4 for yourself, but please keep your own additions to your own project for the time being.  
