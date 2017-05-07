@@ -4,31 +4,21 @@ So this project was originally started with the First person shooter template, b
 ## Input:
 
 Head over to the project's input setting by going to Edit--->Project Settings...--->Input
+
 Now make sure you have all the bindings included in the following Image.
 
-![input_v0 2](https://cloud.githubusercontent.com/assets/1817852/24333840/173d9bcc-1225-11e7-860c-a639a772ef9e.png)
+![input](https://cloud.githubusercontent.com/assets/1817852/25784932/1e9cf750-333b-11e7-8478-8df7550d2a9e.png)
 
-Most of these should have been included by creating the template project.  The new entries are for the PlayerShip class. Thruster, Break, and Impulse are new.  
+Without these mappings the code triggered on input will fail. 
 
 ## Compiling trouble:
 
 When you update to the latest version of the project it may fail to compile because your project is not including all of the UE4 modules required by the AI or some other new system.  Locate the build file in your unreal project "..\FPDev\Source\FPDev\FPDev.Build.cs" and use Visual Studio to make sure it appears as follows. 
 
-`
-// Copyright 1998-2016 Epic Games, Inc. All Rights Reserved.
 
-using UnrealBuildTool;
+`using UnrealBuildTool; public class FPDev : ModuleRules { public FPDev(TargetInfo Target) { PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore","HeadMountedDisplay", "GameplayTasks" }); }}`
 
-public class FPDev : ModuleRules
-{
-	public FPDev(TargetInfo Target)
-	{
-		PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine", "InputCore", "HeadMountedDisplay", "GameplayTasks" });
-	}
-}
-`
-
-## Making the Player Character a Ship:
+## Making the Player Character a Ship (optional):
 
 The First Person Shooter template naturally starts with a first person character (an extension of FPDevCharacter class).  We want to change to use a Ship (an extension of PlayerShip class).
 
