@@ -25,7 +25,7 @@ Movement Characteristics of the Impulse Engine effect how Velocity changes under
 
 ## Creating your own custom **_Impulse Engine_**:
 
-1. Navigate to " C++ Classes -> FPDev " in the Content Browser select the ImpulseEngineComponet class and right click to select "Create Blueprint class based on ImpulseEngineComponent".
+1. Navigate to " C++ Classes -> LaOwlSandbox " in the Content Browser select the ImpulseEngineComponet class and right click to select "Create Blueprint class based on ImpulseEngineComponent".
 
 2.  Name your custom engine type and be sure to save under "Content -> SandboxContent ->Mechanic Blueprints".
 
