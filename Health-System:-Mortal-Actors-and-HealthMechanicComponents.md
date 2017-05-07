@@ -17,6 +17,8 @@ Events:
 * **HealthDepleted()**: By default destroys this Actor.  Override to define what happens to an actor when it's health is depleted. Be aware that not forgetting to adjust the Actor's health or destroy the actor will allow TickComponent to continue to call HealthDepleted.
 * **TakeDamage([...See Params...])**:  By default subtracts argument DamageAmount from Actors total health.  Override this method to define how damage applies to this Actor.  
 
+Here is a simple example of a health depleted event which spawns an explosion then destroy's the owning actor. 
+
 ![healthdepleted expload](https://cloud.githubusercontent.com/assets/1817852/25783541/39ce078e-3323-11e7-83c8-cdb1b99703c8.png)
 
 ## Mortal Actors:
