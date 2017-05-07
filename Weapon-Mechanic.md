@@ -1,9 +1,11 @@
 Weapon Mechanics control the function of the character's weapon.  To change the properties of the character's weapons use the Weapon Mechanics helper functions _'Weapon Modifiers'_ after retrieving the character's _'WeaponFunction'_ member with _GetWeaponFunction()_.
 
-You may also make Blueprint class extension of the WeaponMechanic base class to customize your own WeaponMechnic type.  There are two helper functions on the FPDevCharacter class for changing the _WeaponFunction_ member to a WeaponMechanic subclass.  _ChangeWeaponMechanicClass()_ will take a WeaponMechanic subclass and constructs a new object to use as the character's _WeaponFunction_.  _SetWeaponFunction()_ takes an already constructed WeaponMechanic object and set the character's to it.
+You may  make Blueprint class extension of the WeaponMechanic base class to customize your own WeaponMechnic type.  Members of a WeaponMechanic are mutable 
+
+_ArmedCharacter_ Subclasses have a  _Weapon Mechanic Type_ member to allow a default WeaponMechanic subclass to be assigned to them when they are spawned. _ArmedCharacter_ has a _SetWeaponMechanic()_ will take a WeaponMechanic subclass and constructs a new object to use as the character's _WeaponMechanic_.  (It will be added soon anyway, you can construct your custom WeaponMechanic and do a shallow copy of the members for now.)
+
 
 ### Weapon Modifiers:
-
 
 * **ToggleFullAutomatic()** - Switch between semi-automatic and full-automatic.  
 * **ChangePattern(bool[] NewPattern, int32 Width)** - Change _SpreadPattern_ to the given NewPattern array, with given Width. Returns false if invalid pattern and width is given (ie NewPattern.Num() < Width see _SpreadPattern_ below)
