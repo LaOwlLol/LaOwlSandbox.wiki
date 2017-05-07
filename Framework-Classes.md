@@ -1,47 +1,28 @@
-These are c++ classes.  Most of them are extendable into blueprint classes for gameplay tuning and type sand boxing.  Combine and extend them in what ever way works for your sandbox, but modify them on your own branch only please.  
+This _Framework_ is at least a collection of c++ classes most of which are intended to be extended into Blueprints to define custom functionality. This makes each c++ class a type of sand boxing for designers to tune gameplay by adjusting data used at run time.  Combine and extend them in what ever way works for your sandbox.
 
-## Stable Work In Progress classes:
+All classes are subject to change since this is always a work in progress.  I'll try to categories content by how mush its likely to change.
 
-* **[MortalActor](https://github.com/LaOwlLol/FPDev/wiki/Mortal-Actor)** - Unreal Actor with basic health system.  Use this class to make targets with health. 
-* **ShipPawn** - Unreal Pawn with basic health system, and weapon system, projectile, without a WeaponComponent.  Ship also has a Impluse Engine system (more on this later). This Class has no control over it's Engine, so will likely not be great for extending. 
-* **PlayerShip**  A ShipPawn with input bindings and spring arm camera.
-* **[FPDevProjectile](https://github.com/LaOwlLol/FPDev/wiki/Projectile)** - Basic projectile (so far unmodified from template?)
-* **[WeaponMechanic](https://github.com/LaOwlLol/FPDev/wiki/Weapon-Mechanic)** - Custom UObject for defining weapon functionality.  
-* **[ImpulseEngineComponent](https://github.com/LaOwlLol/FPDev/wiki/ImpulseEngineComponent)** - Custom UPrimitiveComponent for defining ship movement characteristics.  
+
+## Mostly Stable :
+
+* **[MortalActor](https://github.com/LaOwlLol/FPDev/wiki/Health-System:-Mortal-Actors-and-HealthMechanicComponents)** - Unreal Actor with basic health system.  Use this class to make targets or environmental objects with health.
+* **[MortalPawn](https://github.com/LaOwlLol/FPDev/wiki/Health-System:-Mortal-Actors-and-HealthMechanicComponents)** - Unreal Actor with basic health system.  Use this class to make simple move-able objects with health.
+* **[MortalCharacter](https://github.com/LaOwlLol/FPDev/wiki/Health-System:-Mortal-Actors-and-HealthMechanicComponents)** - Unreal Character with basic health system.  Use this class (also see subclasses) to make complex moving characters with health.
+* **[HealthMechanicComponent](https://github.com/LaOwlLol/FPDev/wiki/Health-System:-Mortal-Actors-and-HealthMechanicComponents)** - The basic health system interface.  Extend this class to define custom health system and assign your custom health system blueprint to a MortalActor's Health Mechanic Type member variable. 
+* **ShipPlayerCharacter**  An ArmedCharacter subclass with ship movement (ImpulseEngine) component, movement control interface, and input bindings.  Intended to be the base class for Flying Vehicles controlled by a player.
+* **HumanoidPlayerCharacter**  An ArmedCharacter subclass with walking movement control interface, and input bindings.  Intended to be the base class for Walking Humaniods controlled by a player.   
+* **[Projectile](https://github.com/LaOwlLol/FPDev/wiki/Projectile)** - Projectile interface and base class. Extend this class to define a projectile type.
+* **[WeaponMechanic](https://github.com/LaOwlLol/FPDev/wiki/Weapon-Mechanic)** - Base class for weapon firing functionality.  Extend this class to define a custom firing mechanic, and assign it to a ArmedCharacter's Weapon Mechanic type member variable. Or create a custom WeaponMechanic and use it as the template for a weapon functionality to be assigned at runtime with ArmedCharacter's _SetWeaponMechanic_ helper method. 
+* **[ImpulseEngineComponent](https://github.com/LaOwlLol/FPDev/wiki/ImpulseEngineComponent)** - Custom UCharacterMovementComponent for defining ship movement characteristics.  
+
+## Under Construction:
+
+* **[WeaponEntity](https://github.com/LaOwlLol/FPDev/wiki/WeaponEntity)** - intended to be the physical appear of a weapon, for characters with no weapon fixed to skeletal mesh.
 
 ## Semi-Deprecated classes:
 
-* **MortalCharacter** - Unreal Character with basic health system, weapon system, Projectile, and WeaponComponent.
-* **NonPlayerCharacter** - This was a basic implementation of the AI example in Unreal Engine 4.X by Example (Carnall).  It will likely be modified heavily, and/or become discarded in favor of a ship version.
-* **[WeaponComponent](https://github.com/LaOwlLol/FPDev/wiki/Weapon-Component)** - Custom SkeletalMesh for visual/audio of a weapon.  Still in use for MortalCharater which is the base for NonPlayerCharacter.
+None at this time. (convert to LaOwlSandbox if you are still using FPDev classes)
 
 ## Deprecated classes:
 
-* **FPDevCharacter** - Unreal Character with player Controller inputs, SkeletalMesh, First Person Camera, basic health system, WeaponComponent, Projectile, and Weapon Function (WeaponMechanic).  Unlike ShipPawn projectile does not inherit velocity of the character.    
-
-
-## Extending C++ Classes to create a Blueprint Class:
-
-###1. In Content Browser open the C++ Source folder:
-
-![sourcefolder](https://cloud.githubusercontent.com/assets/1817852/22622353/38dd68a6-eafd-11e6-98d9-815d8eb77430.png)
-
-You must click on the little folder icon to select the C++ folder.
-
-###2. Right click on a "Base Class" to extend and select the "Create Blueprint class based on ...." option.
-
-![extend](https://cloud.githubusercontent.com/assets/1817852/22622388/0dbbf40c-eafe-11e6-8186-ab953452aec8.png)
-
-I'll show you an example with the MortalActor class.
-
-###3. Give your Blueprint Class a name, and BE SURE TO Save in the Blueprints folder.
-
-![nameblueprint](https://cloud.githubusercontent.com/assets/1817852/22622403/9e57bf50-eafe-11e6-94e8-6f8550150a63.png)
-
-BE SURE TO SAVE IN THE BLUEPRINTS FOLDER!
-
-###4.  Customize you class in the Blueprints Editor.
-
-![browsetobps](https://cloud.githubusercontent.com/assets/1817852/22622422/07ba2136-eaff-11e6-84af-44906b310549.png)
-
-If the BP editor does not open automatically navigate to your new BP class in the content browser and open the BP editor by double clicking your new BP class.
+None at this time. (convert to LaOwlSandbox if you are still using FPDev classes)
