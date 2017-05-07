@@ -15,8 +15,10 @@ Verify the location where Git Desktop has cloned the project. You will need this
 ### 3. Copy the files:
   
   Copy and paste files
-  From: "Your Git Projects"/LaOwlSandbox/Source/LaOwlSandbox/ 
-  To: "Your Unreal Projects"/LaOwlSandbox/Source/LaOwlSandbox/
+
+From: "Your Git Projects"/LaOwlSandbox/Source/LaOwlSandbox/ 
+
+To: "Your Unreal Projects"/LaOwlSandbox/Source/LaOwlSandbox/
 
   a. Copy all of them.
   
